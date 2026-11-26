@@ -1,0 +1,8 @@
+{
+  "description": "One funny line pitching the worst pizza topping imaginable, written for make.fun's \"The Worst Pizza Topping\" bounty.",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "worst-pizza-topping-goldfish",
+  "type": "module",
+  "version": "1.0.0"
+}
